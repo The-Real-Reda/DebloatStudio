@@ -1,2 +1,11 @@
-We are not responsible for any damages whatsoever that your computer or OS might sustain. Download the app and use it at your own risk.
+# Debloat Studio
+
+A bloat remover for Windows 10/11: Store apps, OEM trialware, desktop programs.
+
+MIT License (c) 2026 The_Real_Crafter
+
+Download the latest version from the Releases page.
+
+*DISCLAMER:* We are not responsible for any damages whatsoever that your computer or OS might sustain. Download the app and use it at your own risk.
+
 Contact for any issues with the app at: mohammedredasadaoui.pro@gmail.com
