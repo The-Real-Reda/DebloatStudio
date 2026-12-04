@@ -18,7 +18,7 @@ We are not responsible for any damages whatsoever that your computer or OS might
 
 ## Installation
 
-1. Go to the ([https://github.com/The-Real-Reda/DebloatStudio/releases]"Debloat Studio GitHub Releases") page.
+1. Go to the ([https://github.com/The-Real-Reda/DebloatStudio/releases]Debloat Studio GitHub Releases) page.
 2. Download the latest release in your preferred format:
    * **Installer (`.exe`):** Runs a standard setup wizard to install the application on your PC.
    * **Portable (`.zip`):** Extract the archive to any folder and run the executable directly without installation.
@@ -34,7 +34,7 @@ We are not responsible for any damages whatsoever that your computer or OS might
 
 ### 2. OEM Trialware Cleanup
 * Detect and uninstall manufacturer-installed bloatware and trial software.
-* Frees up background resources and startup processes.
+* Free up background resources and startup processes.
 
 ### 3. Desktop Programs Uninstaller
 * Scan standard Win32 desktop applications installed on your system.
